@@ -1,9 +1,10 @@
 package me.psiber.thisisstone.init;
 
+import me.psiber.thisisstone.block.GenericPillarBlock;
 import me.psiber.thisisstone.block.GenericSlabBlock;
 import me.psiber.thisisstone.block.GenericStairBlock;
-import me.psiber.thisisstone.block.GenericWallBlock;
 import me.psiber.thisisstone.block.GenericStoneBlock;
+import me.psiber.thisisstone.block.GenericWallBlock;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.SoundType;
 import net.neoforged.neoforge.registries.DeferredHolder;
@@ -142,7 +143,7 @@ public class ThisIsStoneModBlocks {
 
       REGISTRY.register("polished_schist",             () -> new GenericStoneBlock(1.4F, 6.0F, SoundType.STONE));
 
-      REGISTRY.register("polished_serpentinite",       () -> new GenericStoneBlock(1.4F, 6.0F, SoundType.STONE));
+      REGISTRY.register("polished_serpentinite",       () -> new GenericPillarBlock(1.4F, 6.0F, SoundType.STONE));
       REGISTRY.register("polished_serpentinite_slab",  () -> new GenericSlabBlock( 1.4F, 6.0F, SoundType.STONE));
       REGISTRY.register("polished_serpentinite_stairs",() -> new GenericStairBlock(1.4F, 6.0F, SoundType.STONE));
 
@@ -177,7 +178,7 @@ public class ThisIsStoneModBlocks {
       REGISTRY.register("scoria_slab",                 () -> new GenericSlabBlock( 0.9F, 3.5F, SoundType.BASALT));
       REGISTRY.register("scoria_stairs",               () -> new GenericStairBlock(0.9F, 3.5F, SoundType.BASALT));
 
-      REGISTRY.register("serpentinite",                () -> new GenericStoneBlock(1.4F, 6.0F, SoundType.STONE));
+      REGISTRY.register("serpentinite",                () -> new GenericPillarBlock(1.4F, 6.0F, SoundType.STONE));
       REGISTRY.register("serpentinite_slab",           () -> new GenericSlabBlock( 1.4F, 6.0F, SoundType.STONE));
       REGISTRY.register("serpentinite_stairs",         () -> new GenericStairBlock(1.4F, 6.0F, SoundType.STONE));
 
