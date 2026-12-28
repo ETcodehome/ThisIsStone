@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=x": {
+      "model": "this_is_stone:block/quartzite_pillar_horizontal",
+      "x": 90,
+      "y": 90
+    },
+    "axis=y": {
+      "model": "this_is_stone:block/quartzite_pillar"
+    },
+    "axis=z": {
+      "model": "this_is_stone:block/quartzite_pillar_horizontal",
+      "x": 90
+    }
+  }
+}

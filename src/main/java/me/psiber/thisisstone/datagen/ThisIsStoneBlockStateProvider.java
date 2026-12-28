@@ -28,8 +28,12 @@ public class ThisIsStoneBlockStateProvider extends BlockStateProvider {
         itemModels().withExistingParent("polished_breccia_wall",
                 modLoc("block/polished_breccia_wall_inventory"));
 
-        simpleBlockWithItem(
-        ThisIsStoneModBlocks.CHISELED_QUARTZITE.get(),
-        models().cubeAll("chiseled_quartzite", modLoc("block/chiseled_quartzite")));
+        simpleBlockWithItem(ThisIsStoneModBlocks.CHISELED_QUARTZITE.get(),
+                models().cubeAll("chiseled_quartzite", modLoc("block/chiseled_quartzite")));
+
+        axisBlock(ThisIsStoneModBlocks.QUARTZITE_PILLAR.get(),
+                modLoc("block/quartzite_pillar_side"),
+                modLoc("block/quartzite_pillar_top"));
+        itemModels().withExistingParent( "quartzite_pillar", modLoc("block/quartzite_pillar"));
     }
 }
