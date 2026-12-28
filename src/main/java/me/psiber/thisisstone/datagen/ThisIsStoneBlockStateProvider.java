@@ -27,5 +27,9 @@ public class ThisIsStoneBlockStateProvider extends BlockStateProvider {
         models().wallInventory("polished_breccia_wall_inventory", texture);
         itemModels().withExistingParent("polished_breccia_wall",
                 modLoc("block/polished_breccia_wall_inventory"));
+
+        simpleBlockWithItem(
+        ThisIsStoneModBlocks.CHISELED_QUARTZITE.get(),
+        models().cubeAll("chiseled_quartzite", modLoc("block/chiseled_quartzite")));
     }
 }

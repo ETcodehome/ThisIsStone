@@ -30,7 +30,9 @@ public class ThisIsStoneModBlocks {
         REGISTRY.register("polished_breccia_wall",
                 () -> new GenericWallBlock(1.2F, 5.0F, SoundType.STONE));
                      
-
+        public static final DeferredHolder<Block, GenericStoneBlock> CHISELED_QUARTZITE =
+        REGISTRY.register("chiseled_quartzite",
+                () -> new GenericStoneBlock(2.0F, 9.0F, SoundType.STONE));
 
    static{
 
