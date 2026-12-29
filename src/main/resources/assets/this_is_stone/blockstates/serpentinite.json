@@ -1,7 +1,16 @@
 {
   "variants": {
-    "": {
+    "axis=x": {
+      "model": "this_is_stone:block/serpentinite",
+      "x": 90,
+      "y": 90
+    },
+    "axis=y": {
       "model": "this_is_stone:block/serpentinite"
+    },
+    "axis=z": {
+      "model": "this_is_stone:block/serpentinite",
+      "x": 90
     }
   }
 }

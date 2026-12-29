@@ -1,13 +1,8 @@
 {
-  "parent": "block/cube",
+  "parent": "block/cube_column",
   "textures": {
-    "down": "this_is_stone:block/polished_serpentinite",
-    "up": "this_is_stone:block/polished_serpentinite",
-    "north": "this_is_stone:block/polished_serpentinite",
-    "east": "this_is_stone:block/polished_serpentinite",
-    "south": "this_is_stone:block/polished_serpentinite",
-    "west": "this_is_stone:block/polished_serpentinite",
-    "particle": "this_is_stone:block/polished_serpentinite"
+    "side": "this_is_stone:block/polished_serpentinite_side",
+    "end": "this_is_stone:block/polished_serpentinite_top"
   },
   "render_type": "solid"
 }

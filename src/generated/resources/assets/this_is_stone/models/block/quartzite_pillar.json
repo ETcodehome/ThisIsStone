@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "this_is_stone:block/quartzite_pillar_top",
+    "side": "this_is_stone:block/quartzite_pillar_side"
+  }
+}

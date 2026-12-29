@@ -130,5 +130,7 @@
   "block.this_is_stone.arkosic_sandstone_slab": "Arkosic Sandstone Slab",
   "block.this_is_stone.soapstone_stairs": "Soapstone Stairs",
   "block.this_is_stone.arkosic_sandstone_stairs": "Arkosic Sandstone Stairs",
-  "block.this_is_stone.polished_marble_brick_slab": "Polished White Marble Brick Slab"
+  "block.this_is_stone.polished_marble_brick_slab": "Polished White Marble Brick Slab",
+  "block.this_is_stone.polished_breccia": "Polished Breccia",
+  "block.this_is_stone.polished_breccia_wall": "Polished Breccia Wall"
 }

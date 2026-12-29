@@ -1,8 +1,8 @@
 {
   "parent": "block/inner_stairs",
   "textures": {
-    "bottom": "this_is_stone:block/serpentinite",
-    "top": "this_is_stone:block/serpentinite",
+    "bottom": "this_is_stone:block/serpentinite_top",
+    "top": "this_is_stone:block/serpentinite_top",
     "side": "this_is_stone:block/serpentinite"
   },
   "render_type": "solid"

@@ -1,0 +1,6 @@
+{
+  "parent": "block/cube_all",
+  "textures": {
+    "all": "this_is_stone:block/polished_breccia"
+  }
+}

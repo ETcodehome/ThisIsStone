@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/stairs",
+  "textures": {
+    "bottom": "this_is_stone:block/polished_breccia",
+    "side": "this_is_stone:block/polished_breccia",
+    "top": "this_is_stone:block/polished_breccia"
+  }
+}

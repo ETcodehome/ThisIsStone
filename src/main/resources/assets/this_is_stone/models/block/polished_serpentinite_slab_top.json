@@ -1,9 +1,9 @@
 {
   "parent": "block/slab_top",
   "textures": {
-    "bottom": "this_is_stone:block/polished_serpentinite",
-    "top": "this_is_stone:block/polished_serpentinite",
-    "side": "this_is_stone:block/polished_serpentinite"
+    "bottom": "this_is_stone:block/polished_serpentinite_top",
+    "top": "this_is_stone:block/polished_serpentinite_top",
+    "side": "this_is_stone:block/polished_serpentinite_side"
   },
   "render_type": "solid"
 }

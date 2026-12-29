@@ -1,14 +1,42 @@
 package me.psiber.thisisstone.init;
 
-import me.psiber.thisisstone.block.*;
+import me.psiber.thisisstone.block.GenericPillarBlock;
+import me.psiber.thisisstone.block.GenericSlabBlock;
+import me.psiber.thisisstone.block.GenericStairBlock;
+import me.psiber.thisisstone.block.GenericStoneBlock;
+import me.psiber.thisisstone.block.GenericWallBlock;
 import net.minecraft.world.level.block.Block;
-import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.block.SoundType;
+import net.neoforged.neoforge.registries.DeferredHolder;
 import net.neoforged.neoforge.registries.DeferredRegister;
 
 public class ThisIsStoneModBlocks {
 
    public static final DeferredRegister<Block> REGISTRY = DeferredRegister.createBlocks("this_is_stone");
+
+   public static final DeferredHolder<Block, GenericStoneBlock> POLISHED_BRECCIA =
+        REGISTRY.register("polished_breccia",
+                () -> new GenericStoneBlock(1.2F, 5.0F, SoundType.STONE));
+
+   public static final DeferredHolder<Block, GenericSlabBlock> POLISHED_BRECCIA_SLAB =
+        REGISTRY.register("polished_breccia_slab",
+                () -> new GenericSlabBlock(1.2F, 5.0F, SoundType.STONE));
+
+   public static final DeferredHolder<Block, GenericStairBlock> POLISHED_BRECCIA_STAIRS =
+        REGISTRY.register("polished_breccia_stairs",
+                () -> new GenericStairBlock(1.2F, 5.0F, SoundType.STONE));
+
+   public static final DeferredHolder<Block, GenericWallBlock> POLISHED_BRECCIA_WALL =
+        REGISTRY.register("polished_breccia_wall",
+                () -> new GenericWallBlock(1.2F, 5.0F, SoundType.STONE));
+                     
+        public static final DeferredHolder<Block, GenericStoneBlock> CHISELED_QUARTZITE =
+                REGISTRY.register("chiseled_quartzite",
+                () -> new GenericStoneBlock(2.0F, 9.0F, SoundType.STONE));
+
+        public static final DeferredHolder<Block, GenericPillarBlock> QUARTZITE_PILLAR =
+                REGISTRY.register("quartzite_pillar",
+                () -> new GenericPillarBlock(2.0F, 9.0F, SoundType.STONE));
 
    static{
 
@@ -121,7 +149,7 @@ public class ThisIsStoneModBlocks {
 
       REGISTRY.register("polished_schist",             () -> new GenericStoneBlock(1.4F, 6.0F, SoundType.STONE));
 
-      REGISTRY.register("polished_serpentinite",       () -> new GenericStoneBlock(1.4F, 6.0F, SoundType.STONE));
+      REGISTRY.register("polished_serpentinite",       () -> new GenericPillarBlock(1.4F, 6.0F, SoundType.STONE));
       REGISTRY.register("polished_serpentinite_slab",  () -> new GenericSlabBlock( 1.4F, 6.0F, SoundType.STONE));
       REGISTRY.register("polished_serpentinite_stairs",() -> new GenericStairBlock(1.4F, 6.0F, SoundType.STONE));
 
@@ -156,7 +184,7 @@ public class ThisIsStoneModBlocks {
       REGISTRY.register("scoria_slab",                 () -> new GenericSlabBlock( 0.9F, 3.5F, SoundType.BASALT));
       REGISTRY.register("scoria_stairs",               () -> new GenericStairBlock(0.9F, 3.5F, SoundType.BASALT));
 
-      REGISTRY.register("serpentinite",                () -> new GenericStoneBlock(1.4F, 6.0F, SoundType.STONE));
+      REGISTRY.register("serpentinite",                () -> new GenericPillarBlock(1.4F, 6.0F, SoundType.STONE));
       REGISTRY.register("serpentinite_slab",           () -> new GenericSlabBlock( 1.4F, 6.0F, SoundType.STONE));
       REGISTRY.register("serpentinite_stairs",         () -> new GenericStairBlock(1.4F, 6.0F, SoundType.STONE));
 
